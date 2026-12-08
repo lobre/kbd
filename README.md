@@ -109,6 +109,12 @@ usually does. Hold them to go to the start or end of the line
 
 ## keyd
 
+On the laptop, keyd also applies the
+[angle mod](https://colemakmods.github.io/ergonomic-mods/angle.html): the
+bottom left row shifts one key to the left, starting on the ISO key next to
+<kbd>Shift</kbd>, so the left wrist stays straight. On a staggered laptop
+keyboard, it is the only way to fix the ergonomics.
+
 By convention this repo lives in `~/src/github.com/lobre/kbd`.
 
 ```sh
