@@ -29,9 +29,9 @@ void housekeeping_task_user(void) {
 
     if (host_keyboard_led_state().caps_lock) {
         r = BALL_LIGHT;
-    } else if (layer_state_cmp(layer_state, _NUM) || layer_state_cmp(layer_state, _NUM_AG)) {
+    } else if (layer_state_cmp(layer_state, _NUMPAD) || layer_state_cmp(layer_state, _NUMPAD_ALTGR)) {
         b = BALL_LIGHT;
-    } else if (layer_state_cmp(layer_state, _UPPER) || layer_state_cmp(layer_state, _ARROW) || layer_state_cmp(layer_state, _TABBING)) {
+    } else if (layer_state_cmp(layer_state, _UPPER) || layer_state_cmp(layer_state, _ARROWING) || layer_state_cmp(layer_state, _TABBING)) {
         g = BALL_LIGHT;
     } else if (get_oneshot_mods()) {
         w = BALL_LIGHT;

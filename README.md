@@ -115,15 +115,17 @@ The board I use the most at my desk. Unlike the Planck and Preonic grids, it
 has column stagger and splits the halves at an angle, which makes it the
 most ergonomic of the three. It is also the only low profile one.
 
-| Where                 | Keys | Switch              | Force | Type    |
-| --------------------- | ---- | ------------------- | ----- | ------- |
-| Space (1.5u)          | 1    | Pink                | 20 g  | Linear  |
-| Other thumb keys      | 4    | Pro Red             | 35 g  | Linear  |
-| Outer (pinky) columns | 6    | Purple              | 25 g  | Linear  |
-| Rest of the board     | 30   | Sunset (holykeebs)  | 40 g  | Tactile |
+| Where             | Keys | Switch             | Force | Type    |
+| ----------------- | ---- | ------------------ | ----- | ------- |
+| Space (1.5u)      | 1    | Pink               | 20 g  | Linear  |
+| Other thumb keys  | 4    | Pro Red            | 35 g  | Linear  |
+| Rest of the board | 36   | Sunset (holykeebs) | 40 g  | Tactile |
 
 The stock 2u space has no stabilizer, so pressing it on the sides did not
 always register. I swapped it for a 1.5u cap on the very light Pink switch.
+
+The pinky columns stay tactile: Tab, Esc, Enter and Backspace need some
+commitment, so a bit of resistance helps.
 
 ## keyd
 
